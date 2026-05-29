@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+
+<html lang="id">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+
+  <style>
+
+    *{ margin:0; padding:0; box-sizing:border-box; font-family:'Poppins',sans-serif; }
+
+    body{ background:#111; color:white; overflow-x:hidden; }
+
+    html{ scroll-behavior:smooth; }
+
+
+
+    /* NAVBAR TERBARU - ELEGAN & BERISI */
+
+    .navbar {
+
+      padding: 15px 0;
+
+      transition: all 0.4s ease;
+
+      background: transparent;
+
+    }
+
+
+
+    .navbar.scrolled {
+
+      background: rgba(18, 18, 18, 0.95);
+
+      backdrop-filter: blur(10px);
+
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+
+      padding: 10px 0;
+
+    }
+
+
+
+    .navbar-brand {
+
+      color: #f4a261 !important;
+
+      font-size: 1.5rem;
+
+      font-weight: 800;
+
+      text-transform: uppercase;
+
+      letter-spacing: 1px;
+
+    }
+
+
+
+    .nav-link {
+
+      color: #fff !important;
+
+      font-weight: 500;
+
+      margin: 0 8px;
+
+      padding: 8px 24px !important;
+
+      border-radius: 50px;
+
+      transition: 0.3s;
+
+      background: rgba(255, 255, 255, 0.08);
+
+      border: 1px solid rgba(255, 255, 255, 0.1);
+
+      text-align: center;
+
+    }
+
+
+
+    .nav-link:hover {
+
+      background: #f4a261;
+
+      color: #fff !important;
+
+      transform: translateY(-2px);
+
+      border-color: #f4a261;
+
+    }
+
+
+
+    .navbar-toggler { border: 1px solid #f4a261 !important; }
+
+    .navbar-toggler-icon { filter: invert(1); }
+
+
+
+    /* HERO */
+
+    .hero{ min-height:100vh; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('awal.jpeg'); background-size:cover; background-position:center; display:flex; align-items:center; padding:120px 0; }
+
+    .hero-text h5{ color:#f4a261; margin-bottom:15px; letter-spacing:2px; }
+
+    .hero-text h1{ font-size:5rem; font-weight:800; line-height:1.1; }
+
+    .hero-text p{ color:#ddd; margin:25px 0; line-height:1.8; max-width:650px; }
+
+    .btn-custom{ background:#f4a261; color:white; padding:14px 35px; border-radius:50px; text-decoration:none; display:inline-block; transition:0.3s; font-weight:600; }
+
+    .btn-custom:hover{ background:#dd8a47; transform:translateY(-4px); color:white; }
+
+
+
+    /* GLASS CARD */
+
+    .glass-card{ background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.1); backdrop-filter:blur(12px); border-radius:25px; padding:35px; }
+
+    #about{ padding:120px 0; background:#181818; }
+
+    .about-title{ font-size:3rem; font-weight:700; margin-bottom:25px; }
+
+    .about-text{ color:#cfcfcf; line-height:2; }
+
+
+
+    /* MENU */
+
+    #menu{ padding:120px 0; background:#111; }
+
+    .section-title{ text-align:center; margin-bottom:70px; }
+
+    .section-title h2{ font-size:3rem; font-weight:700; }
+
+    .menu-card{ background:#1b1b1b; border-radius:25px; overflow:hidden; transition:0.3s; height:100%; border:1px solid rgba(255,255,255,0.06); }
+
+    .menu-card:hover{ transform:translateY(-10px); }
+
+    .menu-img{ width:100%; height:260px; object-fit:cover; }
+
+    .menu-content{ padding:25px; }
+
+    .menu-content h4{ font-weight:700; margin-bottom:10px; }
+
+    .menu-content p{ color:#bbb; margin-bottom:15px; }
+
+    .price{ color:#ffb97f; font-size:1.4rem; font-weight:700; }
+
+
+
+    /* CONTACT */
+
+    #contact{ padding:120px 0; background:#181818; }
+
+    .contact-box{ background:#1f1f1f; border-radius:25px; padding:40px; }
+
+    .form-control{ background:#2b2b2b; border:none; color:white; padding:14px; border-radius:15px; }
+
+    .form-control:focus{ background:#2b2b2b; color:white; box-shadow:none; }
+
+    footer{ background:black; text-align:center; padding:25px; color:#aaa; }
+
+
+
+    @media(max-width:768px){ .hero{ text-align:center; } .hero-text h1{ font-size:2.8rem; } }
+
+  </style>
+
+</head>
+
+<body>
+
+
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto"> <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+  <section class="hero" id="home">
+
+    <div class="container">
+
+      <div class="hero-text">
+
+        <h5>LEGENDARY PORRIDGE FROM SUMEDANG</h5>
+
+        <h1>Bubur Ayam<br>Bandung Miing 22</h1>
+
+        <p>Bubur ayam gurih dengan topping melimpah, tekstur lembut, dan cita rasa khas Bandung yang jadi favorit warga Sumedang.</p>
+
+        <a href="#menu" class="btn-custom">Lihat Menu</a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <section id="about">
+
+    <div class="container">
+
+      <div class="glass-card">
+
+        <h2 class="about-title">Tentang Kami</h2>
+
+        <p class="about-text">
+
+          Bubur Ayam Bandung Miing 22 merupakan salah satu tempat makan bubur favorit di Sumedang.
+
+          Terletak di Jalan Prabu Geusan Ulun dekat Kebon Kol, tempat ini terkenal dengan rasa gurih khas Bandung, topping melimpah, dan harga yang terjangkau.
+
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <section id="menu">
+
+    <div class="container">
+
+      <div class="section-title"><h2>Menu</h2></div>
+      
+      <h1>Menu Kami</h1>
+
+      <div class="row g-4">
+
+        <div class="col-md-6 col-lg-4"><div class="menu-card"><img src="special.jpeg" class="menu-img"><div class="menu-content"><h4>Bubur Ayam Special</h4><p>Bubur + Cakue + Ayam + Ati Ampela + Telor</p><div class="price">Rp20.000</div></div></div></div>
+
+        <div class="col-md-6 col-lg-4"><div class="menu-card"><img src="telur.jpeg" class="menu-img"><div class="menu-content"><h4>Bubur Ayam Telor</h4><p>Bubur + Cakue + Ayam + Telor</p><div class="price">Rp18.000</div></div></div></div>
+
+        <div class="col-md-6 col-lg-4"><div class="menu-card"><img src="ati ampela.jpeg" class="menu-img"><div class="menu-content"><h4>Bubur Ati Ampela</h4><p>Bubur + Cakue + Ayam + Ati Ampela</p><div class="price">Rp18.000</div></div></div></div>
+
+        <div class="col-md-6 col-lg-4"><div class="menu-card"><img src="ayam biasa.jpeg" class="menu-img"><div class="menu-content"><h4>Bubur Ayam Biasa</h4><p>Bubur+Cakue+Ayam</p><div class="price">Rp16.000</div></div></div></div>
+      
+        <div class="col-md-6 col-lg-4"><div class="menu-card"><img src="polos.jpeg" class="menu-img"><div class="menu-content"><h4>Bubur Polos</h4><p>Hanya Bubur Saja</p><div class="price">Rp9.000</div></div></div></div>
+        </div>
+<div>
+  <h1>Menu favorit</h1>
+
+   <div class="col-md-6 col-lg-4"><div class="menu-card"><img src="special.jpeg" class="menu-img"><div class="menu-content"><h4>Bubur Ayam Special</h4><p>Bubur + Cakue + Ayam + Ati Ampela + Telor</p><div class="price">Rp20.000</div></div></div></div>
+   
+</div>
+    </div>
+
+  </section>
+
+<section id="contact" style="padding: 80px 0; background: #181818;">
+  <div class="container">
+    <div class="contact-box" style="background: #1f1f1f; border-radius: 20px; padding: 40px; text-align: center;">
+      <h2 style="color: white; margin-bottom: 20px;">Contact & Location</h2>
+      <p style="color: #ccc;">📍 Jalan Prabu Geusan Ulun, Kebon Kol, Sumedang Selatan</p>
+      <p style="color: #ccc;">🛵 Tersedia di GoFood</p>
+      <p style="color: #ccc;">💰 Harga Rp9.000 - Rp20.000</p>
+      
+      <div style="display: flex; justify-content: center; gap: 15px; margin-top: 25px;">
+        
+        <a href="https://wa.me/6287756540881?text=Halo%20Admin,%20saya%20mau%20pesan%20bubur" 
+           target="_blank" 
+           style="background: #ffb97f; color: white; padding: 8px 20px; border-radius: 50px; text-decoration: none; font-size: 0.9rem; font-weight: 600;">
+           WhatsApp
+        </a>
+
+        <a href="https://www.instagram.com/uliuli_.911" 
+           target="_blank" 
+           style="background: #ffb97f; color: white; padding: 8px 20px; border-radius: 50px; text-decoration: none; font-size: 0.9rem; font-weight: 600;">
+           Instagram
+        </a>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <footer>© 2026 Bubur Ayam Bandung  Miing 22</footer>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+
+    window.addEventListener('scroll', function() {
+
+      const navbar = document.querySelector('.navbar');
+
+      if (window.scrollY > 50) {
+
+        navbar.classList.add('scrolled');
+
+      } else {
+
+        navbar.classList.remove('scrolled');
+
+      }
+
+    });
+
+  </script>
+
+</body>
+
+</html>
